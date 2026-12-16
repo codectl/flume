@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.1.0](https://github.com/codectl/flume/compare/v1.0.0...v1.1.0) (2026-12-16)
+
+
+### Features
+
+* **deps:** bump actions/setup-go from 7.0.0 to 7.1.0 ([#8](https://github.com/codectl/flume/issues/8)) ([0080dcb](https://github.com/codectl/flume/commit/0080dcbb2521727815b656f2ec834402ce68fed3))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.2 ([#9](https://github.com/codectl/flume/issues/9)) ([759c900](https://github.com/codectl/flume/commit/759c9002ecb5c705f757bb4e27f66ec502482ed9))
+* **deps:** bump terraform-linters/setup-tflint from 6.2.2 to 6.3.2 ([#6](https://github.com/codectl/flume/issues/6)) ([ceb4258](https://github.com/codectl/flume/commit/ceb42581c7f3f048d4dd80f0dba49e3efe40bab0))
+
 ## 1.0.0 (2026-10-06)
 
 
