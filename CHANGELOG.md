@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/codectl/flume/compare/v1.1.0...v1.2.0) (2026-12-18)
+
+
+### Features
+
+* expose release created and tag name from release please workflow ([#10](https://github.com/codectl/flume/issues/10)) ([8e0a54a](https://github.com/codectl/flume/commit/8e0a54a8a5c4690fd7275574cdb81c7493ad2067))
+
 ## [1.1.0](https://github.com/codectl/flume/compare/v1.0.0...v1.1.0) (2026-12-16)
 
 
